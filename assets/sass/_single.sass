@@ -1,0 +1,102 @@
+.article-wrapper
+  background-color: #FFFAE0
+.post-header
+  &-wrapper
+    position: relative
+    padding: 200px 0 60px 100px
+  &-category
+    a
+      text-decoration: none
+      padding: 5px
+      color: #29265F
+      background-color: #fff
+      border-radius: 5px
+      margin-right: 10px
+
+  &-title
+    width: 75%
+    font-family: 'Roboto Slab', san-serif
+    color: #fff
+    margin-top: 80px
+  &-subtitle
+    width: 70%
+    color: #fff
+  &-price
+    position: absolute
+    bottom: 62px
+    right: 50px
+    font-size: 48px
+    font-weight: bold
+    padding: 5px 10px
+    border-radius: 5px
+    background-color: #fff
+    color: #ff0000
+
+.post-content
+  padding-top: 50px
+  padding-left: 100px
+  max-width: 960px
+  h1, h2, h3, h4, h5, h6
+    font-family: Roboto Slab
+    font-style: normal
+    font-weight: bold
+  h1
+    font-size: 64px
+  h2
+    font-size: 48px
+  h3
+    font-size: 30px
+
+.post-footer
+  padding: 50px 0 40px 100px
+  a
+    display: inline-block
+    text-decoration: none
+    color: #4e4e4e
+    padding: 12px
+    border-radius: 5px
+    background-color: #ffffffb0
+    margin-right: 10px
+    margin-bottom: 20px
+    font-size: 15px
+    font-weight: 500
+    line-height: 10px
+    border: 1px solid #c4c4c4
+
+  &-links
+    display: block
+    margin-bottom: 20px
+
+.btn
+  &-block
+    display: block
+    text-align: center
+    margin-top: 100px
+    a
+      color: #fff
+
+  &-link
+    display: inline-block
+    border: none
+    border-radius: 5px
+    padding: 15px
+    font-family: 'Roboto', sans-serif
+    font-weight: 500
+    font-size: 18px
+    cursor: pointer
+    background-color: #00C259
+    text-decoration: none
+  &-post
+    padding-bottom: 100px
+
+@media screen and ( max-width: 1024px )
+  .post-header
+    &-subtitle
+      display: none
+    &-wrapper
+      padding: 200px 0 60px 0
+  .post
+    &-content
+      padding-left: 0
+    &-footer
+      padding-left: 0

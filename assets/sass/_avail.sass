@@ -1,0 +1,32 @@
+.avail
+  padding: 70px 0 100px
+  background-color: #008CB8
+  &-link
+    text-decoration: none
+  &-block
+    display: flex
+    margin-top: 100px
+    justify-content: space-between
+  &-title
+    margin: 0
+    color: #fff
+    text-align: center
+  &-card
+    display: flex
+    flex-wrap: wrap
+    justify-content: center
+    align-items: flex-end
+    max-width: 300px
+    max-height: 300px
+    span
+      margin-top: 70px
+      font-size: 34px
+      text-align: center
+      color: #fff
+@media screen and ( max-width: 1024px )
+  .avail
+    &-block
+      flex-direction: column
+      align-items: center
+    &-card
+      margin-bottom: 70px

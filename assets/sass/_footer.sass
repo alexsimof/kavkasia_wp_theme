@@ -1,0 +1,95 @@
+.footer
+  &-wrapper
+    display: flex
+    justify-content: space-between
+    border-bottom: 1px solid #E8E8E8
+  &-block
+    display: flex
+    align-items: center
+    margin-bottom: 30px
+  a:hover
+    color: #000
+  &-nav
+    list-style: none
+    margin-bottom: 50px
+    padding: 0
+    margin-left: 0
+    &-wrapper
+      margin-right: 80px
+  &-img-phone
+    height: 25px
+    margin-right: 20px
+  &-img-mail
+    margin-right: 10px
+  &-img-viber
+    margin-right: 20px
+  &-phone
+    text-decoration: none
+    color: #000
+  &-mail
+    text-decoration: none
+    color: #000
+  &-viber
+    text-decoration: none
+    color: #000
+  &-text-wrapper
+    display: flex
+    justify-content: space-between
+    align-items: flex-end
+  &-copyright
+    margin-bottom: 27px
+
+.sidebar-social
+  a
+    text-decoration: none
+  img
+    width: 30px
+    margin-top: 40px
+
+.sidebar-baners
+  margin-right: auto
+
+.widget
+  margin: 0
+
+.footer
+  &-contacts
+    margin-right: 50px
+    &-post
+      display: flex
+      flex-direction: column
+      justify-content: flex-end
+      margin-right: auto
+
+  &-block-mail
+    display: flex
+    align-items: center
+    margin-bottom: 28px
+  &-block-viber
+    display: flex
+    align-items: center
+    margin-bottom: 32px
+
+@media screen and ( max-width: 1230px )
+  .sidebar-text
+    width: 700px
+
+@media screen and ( max-width: 1024px )
+  .sidebar-text
+    width: 500px
+
+@media screen and ( max-width: 768px )
+  .footer
+    &-wrapper
+      flex-direction: column
+    &-text-wrapper
+      flex-direction: column
+      align-items: flex-start
+  .sidebar-social
+    margin-bottom: 15px
+  .sidebar-text
+    max-width: 500px
+
+@media screen and ( max-width: 576px )
+  .sidebar-text
+    max-width: 300px

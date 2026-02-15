@@ -1,0 +1,117 @@
+.wrapper
+  padding: 100px 0
+  margin: 0
+  background-color: #FFFAE0
+
+.category
+  &-card-link
+    text-decoration: none
+    color: #404040
+  &-title
+    margin-top: 0
+    margin-bottom: 100px
+    font-family: 'Roboto Slab', sans-serif
+    font-weight: 500
+    color: #29265F
+  &-card
+    display: flex
+    justify-content: space-between
+    background-color: #fff
+    margin-bottom: 30px
+    border-radius: 10px
+  &-img
+    width: 300px
+    border-radius: 10px 0 0 10px
+  &-post
+    margin-left: 20px
+    margin-right: auto
+    width: 750px
+    &-excerpt
+      display: block
+      max-width: 830px
+      margin-bottom: 10px
+      color: #000
+
+    &-title
+      margin-top: 10px
+      margin-bottom: 10px
+      color: #404040
+    &-field
+      display: block
+      color: #000
+
+  &-price
+    margin-right: 30px
+    color: #FF0000
+    .price
+      font-size: 36px
+      font-weight: bold
+      margin: 0
+
+.category-pagination
+  margin-top: 100px
+  .navigation
+    display: flex
+    justify-content: center
+
+  .nav-links
+    display: flex
+    justify-content: center
+    align-items: center
+    background-color: #fff
+    border-radius: 5px
+.page-numbers
+  padding: 17px 25px
+  color: #262D33
+  font-weight: bold
+  font-size: 14px
+  line-height: 20px
+  text-decoration: none
+  &:not(:last-child)
+    border-right: 1px solid #D9DADB
+
+.prev
+  &::before
+    content: ''
+    width: 15px
+    height: 7px
+    display: inline-block
+    background: url(../images/arrow-prev.svg)
+    background-repeat: no-repeat
+    background-position: center
+    margin-right: 10px
+
+.next
+  &::after
+    content: ''
+    width: 15px
+    height: 7px
+    display: inline-block
+    background: url(../images/arrow-next.svg)
+    background-repeat: no-repeat
+    background-position: center
+    margin-left: 10px
+
+.current
+  color: #4592FF
+
+@media screen and ( max-width: 1024px )
+  .category
+    &-card
+      flex-direction: column
+      max-width: 350px
+      margin: auto
+      margin-bottom: 20px
+    &-img
+      width: 350px
+      border-radius: 10px 10px 0 0
+    &-post
+      &-field
+        display: block
+        margin-bottom: 10px
+    &-price
+      text-align: center
+  .prev
+    display: none
+  .next
+    display: none

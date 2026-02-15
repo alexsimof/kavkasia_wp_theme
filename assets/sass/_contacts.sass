@@ -1,0 +1,105 @@
+.contacts-page-wrapper
+  background-color: #FFFAE0
+  padding: 50px 0 100px 0
+
+.contacts
+  &-wrapper
+    display: flex
+    justify-content: space-between
+  &-left
+    margin-top: 115px
+    width: 48%
+  &-right
+    width: 48%
+  &-title
+    margin-bottom: 50px
+  &-name
+    width: 100%
+    height: 50px
+    font-family: 'Roboto', sans-serif
+    margin-bottom: 10px
+    padding-left: 10px
+  &-email
+    width: 100%
+    height: 50px
+    font-family: 'Roboto', sans-serif
+    margin-bottom: 10px
+    padding-left: 10px
+  &-textarea
+    width: 100%
+    font-family: 'Roboto', sans-serif
+    margin-bottom: 10px
+    padding-left: 10px
+  &-submit
+    background-color: #00C259
+    color: #fff
+    padding: 10px 30px
+    text-align: center
+    border: none
+    border-radius: 3px
+    font-family: 'Roboto', sans-serif
+  &-phoneua, &-phonege, &-mail, &-viber
+    display: block
+    text-decoration: none
+    color: #404040
+    margin-left: 20px
+  &-block
+    display: flex
+    align-items: center
+    margin-bottom: 10px
+    img
+      height: 25px
+  &-manager
+    display: flex
+    align-items: center
+    margin-bottom: 50px
+  &-content
+    margin-left: 30px
+
+.contacts-head
+  margin-top: 0
+  margin-bottom: 20px
+
+.contacts-img
+  width: 150px
+  height: 150px
+  border-radius: 50%
+
+.sidebar-contacts
+  a
+    text-decoration: none
+  img
+    width: 50px
+    margin-top: 40px
+    margin-right: 5px
+
+@media screen and ( max-width: 1024px )
+  .contacts
+    &-left
+      margin-top: 30px
+    &-manager
+      flex-direction: column
+      align-items: flex-start
+    &-img
+      margin-bottom: 20px
+    &-content
+      margin-left: 0
+@media screen and ( max-width: 768px )
+  .contacts
+    &-wrapper
+      flex-direction: column
+    &-left
+      width: 80%
+    &-right
+      width: 80%
+    &-manager
+      flex-direction: row
+    &-content
+      margin-left: 30px
+
+@media screen and ( max-width: 576px )
+  .contacts
+    &-manager
+      flex-direction: column
+    &-content
+      margin-left: 0
